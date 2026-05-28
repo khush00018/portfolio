@@ -1,0 +1,30 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.canvas {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 1;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  bottom: -14px;
+  right: 0;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 0.82rem;
+  box-shadow: 0 8px 24px var(--glow);
+  white-space: nowrap;
+}
