@@ -36,8 +36,8 @@ function ContactForm() {
   }
 
   const fields = [
-    { name: 'name',    label: 'Your Name',     type: 'input',    placeholder: 'Jane Doe' },
-    { name: 'email',   label: 'Email Address', type: 'input',    placeholder: 'jane@example.com' },
+    { name: 'name',    label: 'Your Name',     type: 'input',    placeholder: 'khush' },
+    { name: 'email',   label: 'Email Address', type: 'input',    placeholder: 'khush0514@example.com' },
     { name: 'message', label: 'Message',       type: 'textarea', placeholder: 'Tell me about your project...' },
   ];
 
