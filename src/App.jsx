@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Hero from './pages/Hero';
@@ -11,8 +11,12 @@ export default function App() {
   const [theme, setTheme] = useState('dark');
   const toggleTheme = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
 
+  useEffect(() => {
+    document.documentElement.className = theme;
+  }, [theme]);
+
   return (
-    <div className={theme}>
+    <div>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <main>
         <Hero />
